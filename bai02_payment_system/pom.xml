@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>iuh.fit</groupId>
-    <artifactId>payment_factory-method</artifactId>
+    <artifactId>bai02_payment_system</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>payment_factory-method</name>
-    <description>payment_factory-method</description>
+    <name>bai02_payment_system</name>
+    <description>bai02_payment_system</description>
     <url/>
     <licenses>
         <license/>
@@ -32,12 +32,12 @@
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-webmvc</artifactId>
+            <artifactId>spring-boot-starter</artifactId>
         </dependency>
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-webmvc-test</artifactId>
+            <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
     </dependencies>

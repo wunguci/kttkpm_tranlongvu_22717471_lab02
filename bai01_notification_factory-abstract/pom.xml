@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>iuh.fit</groupId>
-    <artifactId>order_management_system</artifactId>
+    <artifactId>bai01_notification_factory-abstract</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>order_management_system</name>
-    <description>order_management_system</description>
+    <name>bai01_notification_factory-abstract</name>
+    <description>bai01_notification_factory-abstract</description>
     <url/>
     <licenses>
         <license/>
@@ -32,12 +32,12 @@
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-test</artifactId>
+            <artifactId>spring-boot-starter-webmvc-test</artifactId>
             <scope>test</scope>
         </dependency>
     </dependencies>
