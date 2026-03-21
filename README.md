@@ -66,6 +66,10 @@ GET http://localhost:8080/logger/count
 
 **Kết luận:** Nếu count = 2, chứng tỏ cả hai controller dùng **cùng một LoggerService instance** (Singleton).
 
+### Diagram
+
+![Singleton Diagram](bai01_logger_service-singleton/diagram/logger_service-singleton.png)
+
 ---
 
 ## 2. Factory Method Pattern - Payment Processor
@@ -127,6 +131,10 @@ POST http://localhost:8080/pay?type=BANK&amount=1000000
 POST http://localhost:8080/pay?type=ZALO&amount=100000
 → Response: 400 Bad Request (hoặc exception message)
 ```
+
+### Diagram
+
+![Factory Method Diagram](bai01_payment_factory-method/diagram/payment_factory-method.png)
 
 ---
 
@@ -224,6 +232,10 @@ Console output:
 
 **Kết luận:** Toàn bộ logic nghiệp vụ không thay đổi, chỉ cần đổi profile. Đây là sức mạnh của **Abstract Factory + Dependency Injection**.
 
+### Diagram
+
+![Abstract Factory Diagram](bai01_notification_factory-abstract/diagram/notification_factory-abstract.png)
+
 ---
 
 ## 4. State + Strategy + Decorator - Order Management System
@@ -271,6 +283,14 @@ cd order_management_system
 mvn spring-boot:run
 ```
 
+### Diagram
+
+![Order State Diagram](bai02_order_management_system/diagram/order_management-state.png)
+
+![Order Strategy Diagram](bai02_order_management_system/diagram/order_management-strategy.png)
+
+![Order Decorator Diagram](bai02_order_management_system/diagram/order_management-decorator.png)
+
 ---
 
 ## 5. State + Strategy + Decorator - Payment System
@@ -314,6 +334,14 @@ Hệ thống thanh toán dùng 3 pattern để mô hình hóa trạng thái than
 cd payment_system
 mvn spring-boot:run
 ```
+
+### Diagram
+
+![Payment State Diagram](bai02_payment_system/diagram/payment_system-state.png)
+
+![Payment Strategy Diagram](bai02_payment_system/diagram/payment_system-strategy.png)
+
+![Payment Decorator Diagram](bai02_payment_system/diagram/payment_system-decorator.png)
 
 ### Lưu ý theo code hiện tại
 
@@ -362,6 +390,14 @@ Hệ thống tính thuế mô phỏng nhiều cách cộng thuế dựa trên lo
 cd tax_calculation_system
 mvn spring-boot:run
 ```
+
+### Diagram
+
+![Tax State Diagram](bai02_tax_calculation_system/diagram/tax_calculation_system-state.png)
+
+![Tax Strategy Diagram](bai02_tax_calculation_system/diagram/tax_calculation_system-strategy.png)
+
+![Tax Decorator Diagram](bai02_tax_calculation_system/diagram/tax_calculation_system-decorator.png)
 
 ---
 
